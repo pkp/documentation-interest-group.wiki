@@ -1,0 +1,6 @@
+* Update <a href="https://www.gitbook.com/book/pkp/learning-ojs-2/details">OJS 2.4.8 documentation</a>
+* Complete <a href="https://www.gitbook.com/book/pkp/ojs3/details">OJS 3.0 documentation</a>
+* Update <a href="https://docs.google.com/document/d/1PEQlRpwfJW2KnBAHLueAf3ruR2UFodBJGYDSlQQDUoA/edit#">Getting Found, Staying Found, 2nd Edition</a>
+* Complete <a href="https://www.gitbook.com/book/pkp/learning-omp/details">OMP 1.2 documentation</a>
+* Review <a href="https://www.gitbook.com/book/pkp/omp-1-2-user-guide/details">OMP 1.2 User Guide</a> (in-app help)
+* Create <a href="https://www.gitbook.com/book/pkp/ojs-user-guide/details">OJS 3.0 User Guide</a> (in-app help)
