@@ -1,1 +1,1 @@
-Welcome to the PKP Documentation Interest Group!
+Welcome to the PKP Documentation Interest Group wiki!
