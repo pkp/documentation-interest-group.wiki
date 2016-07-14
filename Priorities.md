@@ -4,3 +4,5 @@
 * Complete <a href="https://www.gitbook.com/book/pkp/learning-omp/details">OMP 1.2 documentation</a>
 * Review <a href="https://www.gitbook.com/book/pkp/omp-1-2-user-guide/details">OMP 1.2 User Guide</a> (in-app help)
 * Create <a href="https://www.gitbook.com/book/pkp/ojs-user-guide/details">OJS 3.0 User Guide</a> (in-app help)
+* Identify <a href="https://pkp.sfu.ca/wiki/index.php?title=OJS_Documentation">wiki documentation</a> that should be moved into new or existing <a href="https://www.gitbook.com/@pkp">PKP Gitbooks</a>
+* Identify new documents
