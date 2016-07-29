@@ -7,5 +7,6 @@
 * Update <a href="http://pkp.sfu.ca/ojs/docs/technicalreference/2.1/index.html">OJS Technical Reference</a> (or integrate into an existing document?)
 * Create a new <a href="https://docs.google.com/document/d/11wNfb4giv00x7QLddPr_eDI_6VAccp9ApHHvgNENY-k/edit#">Persistent Identifiers document</a>
 * Identify <a href="https://pkp.sfu.ca/wiki/index.php?title=OJS_Documentation">wiki documentation</a> that should be moved into new or existing <a href="https://www.gitbook.com/@pkp">PKP Gitbooks</a>
+* Create a publication ethics document, based on COPE guidelines
 * Identify new documents
 * Translate documents
