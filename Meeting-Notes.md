@@ -4,4 +4,4 @@ Taken in Google Docs / Stored here in Markdown. Calls will happen on the last We
 - September meeting notes blended pretty heavily with the August notes. 
 - October Call Missed.
 - [November 30th, 2016](https://github.com/pkp/documentation-interest-group/blob/master/meeting-notes/2016-11-30.md)
-- [April 26th, 2017 Update](https://github.com/pkp/documentation-interest-group/blob/master/meeting-notes/2017-04-26.md
+- [April 26th, 2017 Update](https://github.com/pkp/documentation-interest-group/blob/master/meeting-notes/2017-04-26.md)
